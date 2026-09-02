@@ -1,0 +1,25 @@
+PRIVACY POLICY — Citadel Siege (template)
+
+Last updated: 2026-08-26
+
+This game ("Citadel Siege") is a turn-based multiplayer strategy game.
+
+DATA WE COLLECT
+- A random device player ID stored only on your device (for async multiplayer).
+- Display name you choose in the lobby.
+- Match state (game progress) when you use online async multiplayer, stored on our game backend (Supabase).
+
+DATA WE DO NOT COLLECT
+- We do not collect email, phone number, precise location, contacts, or advertising IDs for ads (this build has no ads).
+- We do not sell personal data.
+
+NETWORK
+- Online features contact Supabase (wzjqumxxsxybvygversa.supabase.co) to sync turn-based matches.
+
+CHILDREN
+- The game is not directed at children under 13. Do not provide personal information if you are under 13.
+
+CONTACT
+- Replace this line with your support email before publishing.
+
+HOST THIS TEXT on a public HTTPS URL (GitHub Pages, Notion public page, or your site) and paste that URL into Google Play Console → App content → Privacy policy.
